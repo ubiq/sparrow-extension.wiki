@@ -14,7 +14,9 @@ Forked from: https://github.com/MetaMask/metamask-extension
 ## Merging from upstream
 
 Add upstream (just done once):
-```git remote add upstream https://github.com/MetaMask/metamask-extension.git```
+```
+git remote add upstream https://github.com/MetaMask/metamask-extension.git
+```
 
 Run:
 ```
