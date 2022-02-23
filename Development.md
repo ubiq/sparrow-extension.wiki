@@ -25,6 +25,7 @@ Fix merge conflicts.
 At a minimum, run:
 ```
 nvm use
-yarn setup 
+yarn setup
+yarn lint
 yarn lavamoat:auto
 ```
