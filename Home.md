@@ -3,9 +3,9 @@ Forked from: https://github.com/MetaMask/metamask-extension
 ## Changes
 
 * Remove analytics
-* TODO: Remove unused networks
+* Remove unused networks
 * Removed lots of menu items like Swap, Buy
-* TODO: Rebranded for Ubiq.
+* Rebranded for Ubiq. Ubiq default network.
 
 ## Merging from upstream
 
